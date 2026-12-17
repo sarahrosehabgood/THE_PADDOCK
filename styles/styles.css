@@ -591,6 +591,73 @@ h2 {
 }
 
 
+/* ==========================================
+   2026 SEASON — RACE WEEKENDS TABLE
+   ========================================== */
+
+/* Table spacing and overall appearance */
+
+.race-calendar table {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0;
+  margin: 1.2rem 0;
+  font-size: .92rem;
+}
+
+/* Column headings */
+
+.race-calendar thead th {
+  color: #777780;
+  font-size: .7rem;
+  font-weight: 800;
+  letter-spacing: .1em;
+  border-bottom: 2px solid #E2E2E6;
+  padding: .8rem .65rem;
+}
+
+/* Race rows */
+
+.race-calendar tbody td {
+  padding: .95rem .65rem;
+  border-bottom: 1px solid #E9E9EC;
+  vertical-align: middle;
+}
+
+/* Subtle row hover */
+
+.race-calendar tbody tr:hover td {
+  background: #F8F1F1;
+}
+
+/* Round numbers */
+
+.race-calendar .race-round {
+  color: #777780;
+  font-variant-numeric: tabular-nums;
+  font-weight: 500;
+}
+
+/* Grand Prix names */
+
+.race-calendar tbody td strong {
+  color: var(--paddock-charcoal);
+  font-weight: 800;
+}
+
+
+/* Sprint weekend label beneath Grand Prix name */
+
+.race-calendar .sprint-label {
+  display: inline-block;
+  color: var(--paddock-red);
+  font-size: .65rem;
+  font-weight: 800;
+  letter-spacing: .06em;
+  margin-top: .2rem;
+}
+
+
 /* =========================================================
    CALLOUT BOXES & NOTICES
    ========================================================= */
