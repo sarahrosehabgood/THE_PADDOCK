@@ -11,3 +11,10 @@ _site/
 # Operating system files
 .DS_Store
 Thumbs.db
+
+/.quarto/
+**/*.quarto_ipynb
+
+# Python cache files
+__pycache__/
+*.py[cod]

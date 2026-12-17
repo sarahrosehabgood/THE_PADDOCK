@@ -44,12 +44,6 @@ The fight for the Drivers' World Championship.
 
 ::: {.drivers-standings}
 
-| POS | DRIVER | PTS | WINS |
-|:---:|:---|---:|---:|
-| <span class="position-leader">01</span> | **Driver Name** <br> Constructor Name | **425** | 7 |
-| 02 | **Driver Name** <br> Constructor Name | **386** | 5 |
-| 03 | **Driver Name** <br> Constructor Name | **342** | 4 |
-
 :::
 
 ::: {.standings-placeholder}
@@ -67,12 +61,6 @@ The battle between Formula 1's competing teams.
 {{< include includes/constructor-standings.qmd >}}
 
 ::: {.constructors-standings}
-
-| POS. | CONSTRUCTOR | POINTS | WINS |
-|:---:|:---|---:|---:|
-| <span class="position-leader">01</span> | **Constructor Name** | **800** | 12 |
-| 02 | **Constructor Name** | **650** | 8 |
-| 03 | **Constructor Name** | **500** | 5 |
 
 :::
 

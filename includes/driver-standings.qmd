@@ -1,0 +1,31 @@
+::: {.drivers-standings}
+
+| POS. | DRIVER | POINTS | WINS |
+|:---:|:---|---:|---:|
+| <span class="position-leader">01</span> | **Andrea Kimi Antonelli**<br><span class="constructor-name">Mercedes</span> | **442** | 10 |
+| 02 | **Max Verstappen**<br><span class="constructor-name">Red Bull</span> | **341** | 5 |
+| 03 | **George Russell**<br><span class="constructor-name">Mercedes</span> | **294** | 3 |
+| 04 | **Lando Norris**<br><span class="constructor-name">McLaren</span> | **284** | 3 |
+| 05 | **Lewis Hamilton**<br><span class="constructor-name">Ferrari</span> | **283** | 1 |
+| 06 | **Charles Leclerc**<br><span class="constructor-name">Ferrari</span> | **262** | 1 |
+| 07 | **Oscar Piastri**<br><span class="constructor-name">McLaren</span> | **200** | 0 |
+| 08 | **Isack Hadjar**<br><span class="constructor-name">Red Bull</span> | **130** | 0 |
+| 09 | **Liam Lawson**<br><span class="constructor-name">RB F1 Team</span> | **91** | 0 |
+| 10 | **Pierre Gasly**<br><span class="constructor-name">Alpine F1 Team</span> | **54** | 0 |
+| 11 | **Arvid Lindblad**<br><span class="constructor-name">RB F1 Team</span> | **38** | 0 |
+| 12 | **Franco Colapinto**<br><span class="constructor-name">Alpine F1 Team</span> | **35** | 0 |
+| 13 | **Oliver Bearman**<br><span class="constructor-name">Haas F1 Team</span> | **24** | 0 |
+| 14 | **Gabriel Bortoleto**<br><span class="constructor-name">Audi</span> | **15** | 0 |
+| 15 | **Nico Hülkenberg**<br><span class="constructor-name">Audi</span> | **14** | 0 |
+| 16 | **Carlos Sainz**<br><span class="constructor-name">Williams</span> | **11** | 0 |
+| 17 | **Esteban Ocon**<br><span class="constructor-name">Haas F1 Team</span> | **7** | 0 |
+| 18 | **Fernando Alonso**<br><span class="constructor-name">Aston Martin</span> | **7** | 0 |
+| 19 | **Alexander Albon**<br><span class="constructor-name">Williams</span> | **5** | 0 |
+| 20 | **Yuki Tsunoda**<br><span class="constructor-name">RB F1 Team</span> | **1** | 0 |
+| 21 | **Ryo Hirakawa**<br><span class="constructor-name">Haas F1 Team</span> | **1** | 0 |
+| 22 | **Lance Stroll**<br><span class="constructor-name">Aston Martin</span> | **0** | 0 |
+| 23 | **Valtteri Bottas**<br><span class="constructor-name">Cadillac F1 Team</span> | **0** | 0 |
+| 24 | **Sergio Pérez**<br><span class="constructor-name">Cadillac F1 Team</span> | **0** | 0 |
+| 25 | **Rafael Camara**<br><span class="constructor-name">Haas F1 Team</span> | **0** | 0 |
+
+:::

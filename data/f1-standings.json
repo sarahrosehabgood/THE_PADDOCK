@@ -1,0 +1,251 @@
+{
+  "season": 2026,
+  "round": "23",
+  "race_name": "Abu Dhabi Grand Prix",
+  "drivers": [
+    {
+      "position": "1",
+      "driver": "Andrea Kimi Antonelli",
+      "constructor": "Mercedes",
+      "points": "442",
+      "wins": "10"
+    },
+    {
+      "position": "2",
+      "driver": "Max Verstappen",
+      "constructor": "Red Bull",
+      "points": "341",
+      "wins": "5"
+    },
+    {
+      "position": "3",
+      "driver": "George Russell",
+      "constructor": "Mercedes",
+      "points": "294",
+      "wins": "3"
+    },
+    {
+      "position": "4",
+      "driver": "Lando Norris",
+      "constructor": "McLaren",
+      "points": "284",
+      "wins": "3"
+    },
+    {
+      "position": "5",
+      "driver": "Lewis Hamilton",
+      "constructor": "Ferrari",
+      "points": "283",
+      "wins": "1"
+    },
+    {
+      "position": "6",
+      "driver": "Charles Leclerc",
+      "constructor": "Ferrari",
+      "points": "262",
+      "wins": "1"
+    },
+    {
+      "position": "7",
+      "driver": "Oscar Piastri",
+      "constructor": "McLaren",
+      "points": "200",
+      "wins": "0"
+    },
+    {
+      "position": "8",
+      "driver": "Isack Hadjar",
+      "constructor": "Red Bull",
+      "points": "130",
+      "wins": "0"
+    },
+    {
+      "position": "9",
+      "driver": "Liam Lawson",
+      "constructor": "RB F1 Team",
+      "points": "91",
+      "wins": "0"
+    },
+    {
+      "position": "10",
+      "driver": "Pierre Gasly",
+      "constructor": "Alpine F1 Team",
+      "points": "54",
+      "wins": "0"
+    },
+    {
+      "position": "11",
+      "driver": "Arvid Lindblad",
+      "constructor": "RB F1 Team",
+      "points": "38",
+      "wins": "0"
+    },
+    {
+      "position": "12",
+      "driver": "Franco Colapinto",
+      "constructor": "Alpine F1 Team",
+      "points": "35",
+      "wins": "0"
+    },
+    {
+      "position": "13",
+      "driver": "Oliver Bearman",
+      "constructor": "Haas F1 Team",
+      "points": "24",
+      "wins": "0"
+    },
+    {
+      "position": "14",
+      "driver": "Gabriel Bortoleto",
+      "constructor": "Audi",
+      "points": "15",
+      "wins": "0"
+    },
+    {
+      "position": "15",
+      "driver": "Nico Hülkenberg",
+      "constructor": "Audi",
+      "points": "14",
+      "wins": "0"
+    },
+    {
+      "position": "16",
+      "driver": "Carlos Sainz",
+      "constructor": "Williams",
+      "points": "11",
+      "wins": "0"
+    },
+    {
+      "position": "17",
+      "driver": "Esteban Ocon",
+      "constructor": "Haas F1 Team",
+      "points": "7",
+      "wins": "0"
+    },
+    {
+      "position": "18",
+      "driver": "Fernando Alonso",
+      "constructor": "Aston Martin",
+      "points": "7",
+      "wins": "0"
+    },
+    {
+      "position": "19",
+      "driver": "Alexander Albon",
+      "constructor": "Williams",
+      "points": "5",
+      "wins": "0"
+    },
+    {
+      "position": "20",
+      "driver": "Yuki Tsunoda",
+      "constructor": "RB F1 Team",
+      "points": "1",
+      "wins": "0"
+    },
+    {
+      "position": "21",
+      "driver": "Ryo Hirakawa",
+      "constructor": "Haas F1 Team",
+      "points": "1",
+      "wins": "0"
+    },
+    {
+      "position": "22",
+      "driver": "Lance Stroll",
+      "constructor": "Aston Martin",
+      "points": "0",
+      "wins": "0"
+    },
+    {
+      "position": "23",
+      "driver": "Valtteri Bottas",
+      "constructor": "Cadillac F1 Team",
+      "points": "0",
+      "wins": "0"
+    },
+    {
+      "position": "24",
+      "driver": "Sergio Pérez",
+      "constructor": "Cadillac F1 Team",
+      "points": "0",
+      "wins": "0"
+    },
+    {
+      "position": "25",
+      "driver": "Rafael Camara",
+      "constructor": "Haas F1 Team",
+      "points": "0",
+      "wins": "0"
+    }
+  ],
+  "constructors": [
+    {
+      "position": "1",
+      "constructor": "Mercedes",
+      "points": "736",
+      "wins": "13"
+    },
+    {
+      "position": "2",
+      "constructor": "Ferrari",
+      "points": "545",
+      "wins": "2"
+    },
+    {
+      "position": "3",
+      "constructor": "Red Bull",
+      "points": "485",
+      "wins": "5"
+    },
+    {
+      "position": "4",
+      "constructor": "McLaren",
+      "points": "484",
+      "wins": "3"
+    },
+    {
+      "position": "5",
+      "constructor": "RB F1 Team",
+      "points": "116",
+      "wins": "0"
+    },
+    {
+      "position": "6",
+      "constructor": "Alpine F1 Team",
+      "points": "89",
+      "wins": "0"
+    },
+    {
+      "position": "7",
+      "constructor": "Haas F1 Team",
+      "points": "32",
+      "wins": "0"
+    },
+    {
+      "position": "8",
+      "constructor": "Audi",
+      "points": "29",
+      "wins": "0"
+    },
+    {
+      "position": "9",
+      "constructor": "Williams",
+      "points": "16",
+      "wins": "0"
+    },
+    {
+      "position": "10",
+      "constructor": "Aston Martin",
+      "points": "7",
+      "wins": "0"
+    },
+    {
+      "position": "11",
+      "constructor": "Cadillac F1 Team",
+      "points": "0",
+      "wins": "0"
+    }
+  ],
+  "updated_at": "2026-12-17T21:05:15.630026+00:00"
+}

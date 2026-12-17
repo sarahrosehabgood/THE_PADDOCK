@@ -529,8 +529,30 @@ def main():
 
         if driver_data and constructor_data:
 
+            latest_round = str(driver_data.get("round", ""))
+            constructor_round = str(constructor_data.get("round", ""))
+
+            if not latest_round or latest_round != constructor_round:
+                raise RuntimeError(
+                  "Driver and constructor standings do not match."
+                )
+
+            latest_race = next(
+                (
+                    race for race in calendar["races"]
+                    if str(race.get("round")) == latest_round
+                ),
+                None
+            )
+
+            race_name = (
+                latest_race.get("raceName", f"Round {latest_round}")
+                if latest_race
+                else f"Round {latest_round}"
+            )
+
             new_standings = prepare_standings(
-                f"Latest available round",
+                race_name,
                 driver_data,
                 constructor_data
             )

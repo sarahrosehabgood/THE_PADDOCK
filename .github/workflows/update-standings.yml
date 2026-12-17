@@ -9,6 +9,9 @@ on:
   push:
     branches:
       - main
+    paths-ignore:
+      - 'data/**'
+      - 'includes/**'
 
   # Allow manual updates.
   workflow_dispatch:
