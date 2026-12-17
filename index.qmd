@@ -1,0 +1,130 @@
+---
+title: "THE PADDOCK"
+subtitle: "INSIDE THE WORLD OF FORMULA 1"
+page-layout: full
+---
+
+::: {.paddock-hero}
+::: {.hero-kicker}
+THE DRIVERS. THE TEAMS. THE HISTORY. THE NUMBERS.
+:::
+
+# EVERY RACE HAS A STORY.
+
+Explore the world of Formula 1 — from the latest championship battles to the people, places and moments that have shaped the sport.
+
+[EXPLORE THE SEASON](season.qmd){.btn .btn-danger .btn-lg}
+:::
+
+## Welcome to THE PADDOCK
+
+From the people behind the helmets to the engineering behind the machines, Formula 1 is a sport full of stories worth exploring. THE PADDOCK takes a closer look at the competition, personalities and details that make the sport so fascinating.
+
+::: {.section-divider}
+:::
+
+::: {.section-intro}
+::: {.section-kicker}
+EXPLORE THE PADDOCK
+:::
+
+### DISCOVER THE WORLD OF FORMULA 1
+
+Explore the people, technology and stories that make Formula 1 what it is today.
+:::
+
+::: {.feature-grid}
+::: {.feature-card}
+### The 2026 Season
+
+Follow the championship, explore race weekends and discover the stories shaping the current season.
+
+[Explore the season →](season.qmd)
+:::
+
+::: {.feature-card}
+### Drivers
+
+Meet the drivers on the grid and explore their profiles, careers and achievements.
+
+[Meet the drivers →](drivers.qmd)
+:::
+
+::: {.feature-card}
+### Constructors
+
+Discover the teams competing in Formula 1, their histories and their championship achievements.
+
+[Explore the teams →](constructors.qmd)
+:::
+
+::: {.feature-card}
+### F1 Academy
+
+Meet the drivers, follow the races and discover the series developing the next generation of female racing talent.
+
+[Explore F1 Academy →](f1-academy.qmd)
+:::
+:::
+
+::: {.explore-section}
+
+::: {.explore-heading}
+::: {.section-kicker}
+GO BEYOND THE GRID
+:::
+
+## More to discover.
+:::
+
+<p class="explore-description">
+From the world's most challenging circuits to championship records, iconic moments and the technology behind the cars, explore the many dimensions of Formula 1.
+</p>
+
+::: {.explore-grid}
+
+::: {.explore-item}
+::: {.explore-number}
+01 / CIRCUITS & TRACKS
+:::
+
+Explore the circuits that challenge drivers around the world.
+
+[DISCOVER THE CIRCUITS →](circuits.qmd)
+:::
+
+::: {.explore-item}
+::: {.explore-number}
+02 / STATISTICS & RECORDS
+:::
+
+Discover the records, milestones and statistics that define the sport.
+
+[EXPLORE THE STATISTICS →](statistics.qmd)
+:::
+
+::: {.explore-item}
+::: {.explore-number}
+03 / THE HISTORY OF F1
+:::
+
+Revisit the people, rivalries and moments that shaped Formula 1.
+
+[DISCOVER F1 HISTORY →](history.qmd)
+:::
+
+::: {.explore-item}
+::: {.explore-number}
+04 / F1 EXPLAINED
+:::
+
+Understand the rules, strategies and technology behind the racing.
+
+[LEARN ABOUT F1 →](explained.qmd)
+:::
+:::
+:::
+
+::: {.home-note}
+**A note on the data:** THE PADDOCK is an independent Formula 1 fan project and is not affiliated with Formula 1 or the FIA. Season results, standings and historical records will be accompanied by source references and checked against reliable publications. Information on this website is provided for informational purposes and should not be treated as official or live championship data.
+:::

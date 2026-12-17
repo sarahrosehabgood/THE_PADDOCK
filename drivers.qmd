@@ -1,0 +1,18 @@
+---
+title: "Drivers"
+subtitle: "The people behind the helmets"
+---
+
+Explore current Formula 1 drivers, their teams, career paths and achievements. This section will also feature notable drivers from earlier eras.
+
+## Driver profiles
+
+Each profile can include nationality, date of birth, current team, championship titles, race wins, podiums, pole positions and career highlights.
+
+::: {.coming-soon}
+**Coming next:** A searchable driver directory and side-by-side career comparison.
+:::
+
+## The road to Formula 1
+
+F2 and F3 are important parts of the single-seater development landscape. We will use them where relevant to explain how emerging drivers build experience before reaching Formula 1.

@@ -1,0 +1,22 @@
+---
+title: "F1 Academy"
+subtitle: "Developing the next generation of women in motorsport"
+---
+
+F1 Academy is a dedicated single-seater racing series focused on developing and preparing women drivers to progress through the motorsport ladder.
+
+## The championship
+
+This section will cover the series format, drivers, teams, race calendar, results, champions and important milestones.
+
+## Driver profiles
+
+Meet the drivers, learn about their racing backgrounds and follow their progress throughout the championship.
+
+## The development pathway
+
+F1 Academy sits within a wider motorsport development landscape. F3 and F2 will appear here when they help explain progression, opportunities and the challenges of reaching Formula 1.
+
+::: {.coming-soon}
+**Coming next:** A dedicated driver directory, season archive and explainer on the pathway from karting through the junior categories.
+:::

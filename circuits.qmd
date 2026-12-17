@@ -1,0 +1,14 @@
+---
+title: "Circuits"
+subtitle: "Every track has a story"
+---
+
+Explore the venues that make up the Formula 1 calendar, from permanent race tracks to demanding street circuits.
+
+## Circuit guides
+
+Each guide can include the circuit's location, length, number of turns, race distance, lap record (with the record's context and date), and a short history.
+
+::: {.coming-soon}
+**Coming next:** Individual circuit profiles with track maps and verified circuit facts.
+:::

@@ -1,0 +1,28 @@
+---
+title: "Glossary"
+subtitle: "Formula 1 terminology, A to Z"
+---
+
+A growing guide to the words, abbreviations and technical terms used throughout Formula 1.
+
+## A
+
+**Aerodynamics** — The way air moves around the car and how the car is designed to manage that airflow.
+
+**Apex** — The innermost point of a corner, often the point a driver aims to approach before accelerating out.
+
+## D
+
+**DRS** — Drag Reduction System. A system used under specified conditions in certain eras of Formula 1; its operation depends on the regulations in force for the season being discussed.
+
+## P
+
+**Pit stop** — A stop in the pit lane, usually to change tyres or make repairs.
+
+## S
+
+**Safety Car** — A car deployed to control the pace of the field when conditions require it.
+
+::: {.home-note}
+This glossary will grow alongside the explainers. Definitions involving regulations or technology will be dated or season-specific where necessary.
+:::

@@ -1,0 +1,49 @@
+project:
+  type: website
+  output-dir: _site
+
+website:
+  title: "THE PADDOCK"
+  description: "Inside the world of Formula 1."
+  navbar:
+    background: "#15151E"
+    foreground: "#FFFFFF"
+    title: "THE PADDOCK"
+    left:
+      - href: index.qmd
+        text: Home
+      - text: The Sport
+        menu:
+          - href: season.qmd
+            text: 2026 Season
+          - href: drivers.qmd
+            text: Drivers
+          - href: constructors.qmd
+            text: Constructors
+          - href: circuits.qmd
+            text: Circuits
+      - href: f1-academy.qmd
+        text: F1 Academy
+      - text: Explore
+        menu:
+          - href: statistics.qmd
+            text: Statistics & Records
+          - href: history.qmd
+            text: F1 History
+          - href: explained.qmd
+            text: F1 Explained
+          - href: glossary.qmd
+            text: Glossary
+  page-footer:
+    left: "THE PADDOCK"
+    right: "An independent Formula 1 fan project"
+    background: "#15151E"
+    foreground: "#FFFFFF"
+
+format:
+  html:
+    theme: cosmo
+    css: styles/styles.css
+    toc: false
+    smooth-scroll: true
+    link-external-newwindow: true

@@ -1,0 +1,14 @@
+---
+title: "F1 History"
+subtitle: "The people, rivalries and moments that shaped Formula 1"
+---
+
+Travel through Formula 1's history, exploring its different eras, landmark seasons, iconic drivers, constructors and unforgettable races.
+
+## A sport that keeps evolving
+
+We'll look at how cars, circuits, safety, technology, regulations and the championship itself have changed over time.
+
+::: {.coming-soon}
+**Coming next:** A decade-by-decade timeline and features on influential drivers and historic seasons.
+:::

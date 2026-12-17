@@ -1,0 +1,94 @@
+
+---
+title: "The 2026 Season"
+subtitle: "The latest chapter in Formula 1"
+page-layout: full
+---
+
+::: {.season-hero}
+::: {.season-kicker}
+THE 2026 FIA FORMULA ONE WORLD CHAMPIONSHIP.
+:::
+
+# THE 2026 SEASON.
+
+A new chapter in Formula 1. Follow the championship, explore the race weekends and discover the stories shaping the season.
+
+:::
+
+
+::: {.standings-section}
+
+::: {.section-intro}
+::: {.section-kicker}
+THE CHAMPIONSHIP
+:::
+
+### THE STANDINGS
+
+Follow the battle for the 2026 Formula 1 World Championships.
+:::
+
+{{< include includes/standings-meta.qmd >}}
+
+::: {.standings-grid}
+
+::: {.standings-card}
+::: {.standings-card-heading}
+DRIVERS' CHAMPIONSHIP
+:::
+
+The fight for the Drivers' World Championship.
+
+{{< include includes/driver-standings.qmd >}}
+
+::: {.drivers-standings}
+
+| POS | DRIVER | PTS | WINS |
+|:---:|:---|---:|---:|
+| <span class="position-leader">01</span> | **Driver Name** <br> Constructor Name | **425** | 7 |
+| 02 | **Driver Name** <br> Constructor Name | **386** | 5 |
+| 03 | **Driver Name** <br> Constructor Name | **342** | 4 |
+
+:::
+
+::: {.standings-placeholder}
+Full driver standings will appear here, with verified points, wins and source references.
+:::
+:::
+
+::: {.standings-card}
+::: {.standings-card-heading}
+CONSTRUCTORS' CHAMPIONSHIP
+:::
+
+The battle between Formula 1's competing teams.
+
+{{< include includes/constructor-standings.qmd >}}
+
+::: {.constructors-standings}
+
+| POS. | CONSTRUCTOR | POINTS | WINS |
+|:---:|:---|---:|---:|
+| <span class="position-leader">01</span> | **Constructor Name** | **800** | 12 |
+| 02 | **Constructor Name** | **650** | 8 |
+| 03 | **Constructor Name** | **500** | 5 |
+
+:::
+
+::: {.standings-placeholder}
+Constructor standings will be published here, with points and source references.
+:::
+:::
+
+:::
+
+::: {.coming-soon}
+**Standings coming soon:** Championship tables will be updated using verified results and clearly identified sources.
+:::
+
+:::
+
+## Race weekends
+
+A race weekend can include practice sessions, qualifying, sprint sessions at selected events and the Grand Prix. We will explain the format and show how each session contributes to the weekend.

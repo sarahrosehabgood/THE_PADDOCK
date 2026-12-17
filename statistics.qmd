@@ -1,0 +1,18 @@
+---
+title: "Statistics & Records"
+subtitle: "The numbers behind the sport"
+---
+
+Formula 1 produces decades of data. This section will explore driver and constructor records, championship statistics and comparisons across eras.
+
+## What we'll compare
+
+- World Drivers' Championship titles
+- Constructors' Championship titles
+- Grand Prix wins and podiums
+- Pole positions and fastest laps
+- Starts, points and win rates
+
+::: {.home-note}
+**Comparing across eras:** Regulations, calendars, points systems and race formats have changed substantially. Historical comparisons will include context rather than treating every statistic as directly equivalent.
+:::

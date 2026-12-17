@@ -1,0 +1,13 @@
+
+# RStudio temporary files
+.Rproj.user/
+
+# Quarto temporary files
+.quarto/
+
+# Rendered website
+_site/
+
+# Operating system files
+.DS_Store
+Thumbs.db

@@ -1,0 +1,84 @@
+name: Update F1 Standings
+
+on:
+  # Check every six hours.
+  schedule:
+    - cron: "23 */6 * * *"
+
+  # Run when website files are pushed.
+  push:
+    branches:
+      - main
+
+  # Allow manual updates.
+  workflow_dispatch:
+    inputs:
+      force_update:
+        description: "Retrieve the latest standings immediately"
+        required: false
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: f1-standings-update
+  cancel-in-progress: false
+
+jobs:
+  update-and-publish:
+
+    runs-on: ubuntu-latest
+
+    steps:
+
+      # Get the project files.
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      # Install Python.
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      # Install the required package.
+      - name: Install dependencies
+        run: pip install requests
+
+      # Retrieve and process the F1 data.
+      - name: Update championship standings
+        id: update
+        run: python scripts/update_f1_data.py
+        env:
+          F1_SEASON: "2026"
+          FORCE_UPDATE: ${{ github.event_name == 'workflow_dispatch' && inputs.force_update || false }}
+
+      # Save updated data and generated Quarto files.
+      - name: Commit updated F1 data
+        if: steps.update.outputs.changed == 'true'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+          git add data/ includes/
+
+          if ! git diff --cached --quiet; then
+            git commit -m "Update F1 championship standings"
+            git push
+          fi
+
+      # Install Quarto.
+      - name: Set up Quarto
+        if: steps.update.outputs.changed == 'true' || github.event_name == 'push'
+        uses: quarto-dev/quarto-actions/setup@v2
+
+      # Publish the updated website.
+      - name: Publish to GitHub Pages
+        if: steps.update.outputs.changed == 'true' || github.event_name == 'push'
+        uses: quarto-dev/quarto-actions/publish@v2
+        with:
+          target: gh-pages
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}

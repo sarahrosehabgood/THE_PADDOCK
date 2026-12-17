@@ -1,0 +1,19 @@
+---
+title: "F1 Explained"
+subtitle: "Understand what happens on and off the track"
+---
+
+New to Formula 1, or looking to understand the finer details? This section will break down the rules, strategies and technology in straightforward language.
+
+## Topics
+
+- Race weekend formats and points
+- Qualifying and sprint sessions
+- Flags, safety cars and penalties
+- Tyres, pit stops and strategy
+- Aerodynamics, power units and regulations
+- DRS and other racing terminology, with explanations updated when rules change
+
+::: {.coming-soon}
+**Coming next:** Beginner-friendly explainers, diagrams and examples from real race situations.
+:::
