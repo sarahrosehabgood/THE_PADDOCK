@@ -658,6 +658,147 @@ h2 {
 }
 
 
+/* ==========================================
+   RESULTS ARCHIVE — DROP-DOWN CONTROLS
+   ========================================== */
+
+/* Layout for the archive selection menus */
+.archive-controls {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
+  padding: 1.1rem;
+  margin: 1rem 0 1.5rem;
+  background: var(--paddock-paper);
+  border: 1px solid #E2E2E6;
+  border-top: 3px solid var(--paddock-red);
+  border-radius: .35rem;
+}
+
+/* Individual dropdown containers */
+.archive-control {
+  min-width: 0;
+}
+
+/* Dropdown labels */
+.archive-control label {
+  display: block;
+  margin-bottom: .4rem;
+  color: #777780;
+  font-size: .68rem;
+  font-weight: 800;
+  letter-spacing: .1em;
+}
+
+/* Dropdown menus */
+.archive-select {
+  width: 100%;
+  min-height: 2.8rem;
+  padding: .65rem .75rem;
+  color: var(--paddock-charcoal);
+  background: #fff;
+  border: 1px solid #D5D5DB;
+  border-radius: .3rem;
+  font: inherit;
+  font-size: .9rem;
+}
+
+/* Keyboard focus */
+.archive-select:focus-visible {
+  outline: 2px solid var(--paddock-red);
+  outline-offset: 2px;
+}
+
+/* Hide qualifying menu when it isn't needed */
+.archive-segment-control[hidden] {
+  display: none;
+}
+
+/* Results display */
+.archive-results-display {
+  min-width: 0;
+}
+
+/* Results not yet published */
+.archive-unavailable {
+  color: #777780;
+  background: #F1F1F3;
+  border-left: 3px solid var(--paddock-red);
+  padding: .9rem 1rem;
+}
+
+/* Stack dropdowns on smaller screens */
+@media (max-width: 700px) {
+  .archive-controls {
+    grid-template-columns: 1fr;
+  }
+}
+
+
+/* ==========================================
+   RESULTS ARCHIVE — SESSION TABLES
+   ========================================== */
+
+/* Allow tables to scroll on smaller screens */
+.results-table-wrap {
+  width: 100%;
+  overflow-x: auto;
+}
+
+/* Overall table appearance */
+.session-results {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0;
+  margin: 1.2rem 0;
+  font-size: .92rem;
+}
+
+/* Column headings */
+.session-results thead th {
+  color: #777780;
+  font-size: .7rem;
+  font-weight: 800;
+  letter-spacing: .1em;
+  border-bottom: 2px solid #E2E2E6;
+  padding: .8rem .65rem;
+  white-space: nowrap;
+}
+
+/* Result rows */
+.session-results tbody td {
+  padding: .85rem .65rem;
+  border-bottom: 1px solid #E9E9EC;
+  vertical-align: middle;
+}
+
+/* Subtle row hover */
+.session-results tbody tr:hover td {
+  background: #F8F1F1;
+}
+
+/* Driver names */
+.session-results tbody td strong {
+  color: var(--paddock-charcoal);
+  font-weight: 800;
+}
+
+/* Driver abbreviations */
+.session-results .driver-code {
+  display: inline-block;
+  color: #777780;
+  font-size: .72rem;
+  font-weight: 600;
+  margin-left: .4rem;
+}
+
+/* Keep times and numerical results aligned */
+.session-results tbody td:first-child,
+.session-results tbody td:nth-child(n+4) {
+  font-variant-numeric: tabular-nums;
+}
+
+
 /* =========================================================
    CALLOUT BOXES & NOTICES
    ========================================================= */
